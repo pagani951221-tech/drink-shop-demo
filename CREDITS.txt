@@ -1,0 +1,4 @@
+標題字體：源泉圓體（ButTaiwan，SIL Open Font License 1.1），依授權改名為 Tea Round 並只保留本頁用到的字；授權全文見 fonts/。
+飲料、水果、杯子的畫面：用 Blender 5.2（Cycles）自己建模、算圖，示意用。
+環境光：Poly Haven（CC0）https://polyhaven.com/license
+捲動平滑：Lenis（MIT）

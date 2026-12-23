@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="only light">
+<title>示範飲料店｜四款飲料</title><link rel="icon" href="data:,">
+<meta name="description" content="飲料店網站示範：芒果百香、抹茶拿鐵、焦糖咖啡、莓果優格。選一款，看它怎麼做。">
+<meta property="og:type" content="website"><meta property="og:title" content="示範飲料店｜四款飲料"><meta property="og:description" content="飲料店網站示範：芒果百香、抹茶拿鐵、焦糖咖啡、莓果優格。選一款，看它怎麼做。"><meta property="og:url" content="https://pagani951221-tech.github.io/drink-shop-demo/"><meta property="og:image" content="https://pagani951221-tech.github.io/drink-shop-demo/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="m/mango.webp" media="(min-width:901px)"><link rel="preload" as="image" href="m/mango-s.webp" media="(max-width:900px)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-f="mango">
+<a class="skip" href="#menu">跳到菜單</a>
+<header><a class="logo" href="#top">示範飲料店</a><a class="go" href="#menu">菜單</a></header>
+<main>
+<section class="hero" id="top">
+  <div class="films" aria-hidden="true"></div>
+  <div class="t"><h1 id="name" aria-live="polite"><span class="w">芒果</span><span class="w">百香</span></h1><p id="desc"><span class="c">愛文芒果打成果泥，</span><span class="c">加一匙百香果，</span><span class="c">喝得到籽。</span></p>
+    <div class="buy"><span id="price">75 元</span><button class="btn" id="add">放進外帶清單</button></div></div>
+  <div class="pick" role="group" aria-label="選一款"><button aria-pressed="true" data-f="mango">芒果百香</button><button aria-pressed="false" data-f="matcha">抹茶拿鐵</button><button aria-pressed="false" data-f="caramel">焦糖咖啡</button><button aria-pressed="false" data-f="berry">莓果優格</button></div>
+</section>
+<section class="menu" id="menu"><h2>菜單</h2>
+  <ul><li data-f="mango"><button data-i="0" aria-label="芒果百香，75 元，看它怎麼做"><span class="n">芒果百香</span><span class="p">75 元</span><span class="d">愛文芒果打成果泥，加一匙百香果，喝得到籽。</span><span class="pic"><img src="m/mango-p.webp" alt="" loading="lazy" width="736" height="1000"></span></button></li><li data-f="matcha"><button data-i="1" aria-label="抹茶拿鐵，70 元，看它怎麼做"><span class="n">抹茶拿鐵</span><span class="p">70 元</span><span class="d">宇治抹茶現刷，倒進冰鮮奶，微苦。</span><span class="pic"><img src="m/matcha-p.webp" alt="" loading="lazy" width="736" height="1000"></span></button></li><li data-f="caramel"><button data-i="2" aria-label="焦糖咖啡，80 元，看它怎麼做"><span class="n">焦糖咖啡</span><span class="p">80 元</span><span class="d">中焙咖啡加焦糖醬，上面一層奶泡。</span><span class="pic"><img src="m/caramel-p.webp" alt="" loading="lazy" width="736" height="1000"></span></button></li><li data-f="berry"><button data-i="3" aria-label="莓果優格，85 元，看它怎麼做"><span class="n">莓果優格</span><span class="p">85 元</span><span class="d">草莓、藍莓和希臘優格一起打，酸酸的。</span><span class="pic"><img src="m/berry-p.webp" alt="" loading="lazy" width="736" height="1000"></span></button></li></ul></section>
+</main>
+<div class="bag" id="bag" role="status" hidden><span></span><button>清空</button></div>
+<footer>嘿皮製作的設計範例，店名、品項和價格都是虛構的。飲料是電腦算圖，正式版換成店家自己的照片。</footer>
+<script src="lenis.min.js"></script><script src="smooth.js"></script><script src="kit.js"></script><script src="film.js"></script><script src="site.js"></script>
+</body></html>
