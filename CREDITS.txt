@@ -2,3 +2,9 @@
 飲料、水果、杯子的畫面：用 Blender 5.2（Cycles）自己建模、算圖，示意用。
 環境光：Poly Haven（CC0）https://polyhaven.com/license
 捲動平滑：Lenis（MIT）
+
+照片版（s-photo.html）：全部是真的拍出來的照片，直接引用 Unsplash 的圖檔（Unsplash License，可商用），不是店家作品
+一杯黃色的芒果飲料，旁邊有一顆芒果和切成格子的果肉: https://images.unsplash.com/photo-1623065422902-30a2d299bbe4
+玻璃杯裝的抹茶拿鐵，奶泡上拉了一個愛心: https://images.unsplash.com/photo-1582785513054-8d1bf9d69c1a
+加了冰塊的咖啡，牛奶從上面往下散開: https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5
+從上面看一杯粉紅色的莓果飲料，上面放了藍莓和紅莓，旁邊都是葉子: https://images.unsplash.com/photo-1494315153767-9c231f2dfe79
